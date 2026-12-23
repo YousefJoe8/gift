@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>حاجة صغيرة ليك</title>
+<title>حاجة صغيرة ليكي</title>
 <meta name="claude:search" content="صفحة هدية بظرف وباسورد. بعد فتحها تظهر رسالة وصور وأغنية. خلفية نبيتي وخط ذهبي.">
 <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri&display=swap" rel="stylesheet">
 <style>
@@ -30,11 +30,11 @@ figure img{width:100%;display:block}
 <body>
 <main id="lock">
 <svg class="env" viewBox="0 0 150 100" aria-hidden="true"><rect x="1" y="1" width="148" height="98" rx="9" fill="#751a2a" stroke="#c98a63" stroke-width="1.5"/><path d="M3 4L147 96M147 4L3 96" stroke="#c98a63" stroke-width="1.5"/></svg>
-<h1>ليك إنت وبس</h1><hr>
+<h1>ليكي إنتي وبس</h1><hr>
 <form id="f">
-<label for="p">اكتب الباسورد عشان تفتح</label>
+<label for="p">اكتبي الباسورد عشان تفتحي</label>
 <input id="p" type="password" autocomplete="off">
-<button>افتح</button>
+<button>افتحي</button>
 <p id="err" role="alert"></p>
 </form>
 </main>
@@ -68,7 +68,7 @@ const label = () => $("song").textContent = audio.paused ? "شغّل الأغن�
 if (audio) { $("song").hidden = false; audio.onplay = audio.onpause = label; $("song").onclick = () => audio.paused ? audio.play() : audio.pause(); }
 $("f").onsubmit = e => {
   e.preventDefault();
-  const typed = $("p").value.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)); if ((typed.match(/\d+/g) || []).map(Number).join("-") !== PASSWORD) { $("err").textContent = "الباسورد غلط، جرّب تاني"; return; }
+  const typed = $("p").value.replace(/[٠-٩]/g, d => "٠١٢٣٤٥٦٧٨٩".indexOf(d)); if ((typed.match(/\d+/g) || []).map(Number).join("-") !== PASSWORD) { $("err").textContent = "الباسورد غلط، جرّبي تاني"; return; }
   $("lock").hidden = true; $("gift").hidden = false; scrollTo(0,0);
   if (audio) audio.play().catch(()=>{});
 };
